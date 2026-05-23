@@ -82,7 +82,7 @@ export default function App() {
           <motion.div initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1 }} className="relative z-20 mt-10 md:mt-0">
             <motion.div animate={{ backgroundPosition: ['0% 50%', '100% 50%', '0% 50%'] }} transition={{ duration: 4, repeat: Infinity, ease: "linear" }} className="p-[6px] md:p-[8px] rounded-[3.5rem] md:rounded-[4.5rem] bg-gradient-to-r from-sky-300 via-blue-600 to-sky-300 bg-[length:200%_200%] shadow-2xl shadow-sky-500/30">
               <div className="rounded-[3rem] md:rounded-[4rem] overflow-hidden border-4 border-white bg-white">
-                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070" className="w-full object-cover" alt="Physiotherapy" />
+                <img src="/4.jpeg" className="w-full object-cover" alt="Physiotherapy" />
               </div>
             </motion.div>
             <motion.div animate={{ y: [-10, 10, -10] }} transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }} className="absolute -bottom-6 -left-4 md:-bottom-8 md:-left-8 bg-white p-4 md:p-6 rounded-[2rem] md:rounded-[2.5rem] shadow-2xl flex md:block items-center gap-3 border border-slate-50 z-30">
